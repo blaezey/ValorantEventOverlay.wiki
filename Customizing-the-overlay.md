@@ -1,0 +1,1 @@
+After downloading and installing, you will need to change some files to have the overlay 'fit' for VALORANT broadcasts. I will go through how to do so in steps.
